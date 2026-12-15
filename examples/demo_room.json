@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "room": {
+    "size_xyz": [
+      5,
+      2.8,
+      5
+    ],
+    "wall_colors_nesw": [
+      [
+        0.81,
+        0.83,
+        0.75
+      ],
+      [
+        0.89,
+        0.86,
+        0.79
+      ],
+      [
+        0.9,
+        0.88,
+        0.83
+      ],
+      [
+        0.88,
+        0.84,
+        0.76
+      ]
+    ],
+    "floor": "light_wood.png",
+    "ceiling": false,
+    "grid": true
+  },
+  "light": {
+    "position": [
+      0.32,
+      2.56,
+      0.25
+    ],
+    "color": [
+      1,
+      0.95,
+      0.86
+    ],
+    "intensity": 4.7,
+    "attenuation": [
+      1,
+      0.22,
+      0.18
+    ],
+    "ambient": 0.48,
+    "enabled": true,
+    "shadows": true
+  },
+  "cameras": {
+    "active": "orbit",
+    "top": {
+      "center_xz": [
+        0,
+        0
+      ],
+      "zoom": 1
+    },
+    "first_person": {
+      "position_xz": [
+        -0.32,
+        2.05
+      ],
+      "yaw_deg": -84,
+      "pitch_deg": -11,
+      "fov_deg": 66
+    },
+    "orbit": {
+      "yaw_deg": 48,
+      "pitch_deg": 37,
+      "zoom": 1.11
+    }
+  },
+  "objects": [
+    {
+      "id": 1,
+      "model": "bed",
+      "position": [
+        -1.55,
+        0,
+        -1.12
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "finish": {
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "ambient": 1,
+        "diffuse": 1,
+        "specular": 1,
+        "gloss": 1
+      }
+    },
+    {
+      "id": 2,
+      "model": "desk",
+      "position": [
+        1.37,
+        0,
+        -1.96
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "finish": {
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "ambient": 1,
+        "diffuse": 1,
+        "specular": 1,
+        "gloss": 1
+      }
+    },
+    {
+      "id": 3,
+      "model": "chair",
+      "position": [
+        1.21,
+        0,
+        -1.21
+      ],
+      "yaw_deg": 180,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "finish": {
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "ambient": 1,
+        "diffuse": 1,
+        "specular": 1,
+        "gloss": 1
+      }
+    },
+    {
+      "id": 4,
+      "model": "sofa",
+      "position": [
+        1.83,
+        0,
+        0.98
+      ],
+      "yaw_deg": -90,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "finish": {
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "ambient": 1,
+        "diffuse": 1,
+        "specular": 1,
+        "gloss": 1
+      }
+    },
+    {
+      "id": 5,
+      "model": "table",
+      "position": [
+        0.62,
+        0,
+        1.19
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "finish": {
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "ambient": 1,
+        "diffuse": 1,
+        "specular": 1,
+        "gloss": 1
+      }
+    },
+    {
+      "id": 6,
+      "model": "shelf",
+      "position": [
+        -2.13,
+        0,
+        0.61
+      ],
+      "yaw_deg": 90,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "finish": {
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "ambient": 1,
+        "diffuse": 1,
+        "specular": 1,
+        "gloss": 1
+      }
+    },
+    {
+      "id": 7,
+      "model": "lamp",
+      "position": [
+        1.93,
+        0,
+        -0.5
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "finish": {
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "ambient": 1,
+        "diffuse": 1,
+        "specular": 1,
+        "gloss": 1
+      }
+    },
+    {
+      "id": 8,
+      "model": "plant",
+      "position": [
+        -1.75,
+        0,
+        1.79
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "finish": {
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "ambient": 1,
+        "diffuse": 1,
+        "specular": 1,
+        "gloss": 1
+      }
+    }
+  ]
+}

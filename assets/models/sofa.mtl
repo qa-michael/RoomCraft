@@ -1,0 +1,28 @@
+newmtl cream
+Ka 0.94 0.94 0.94
+Kd 0.890 0.850 0.770
+Ks 0.16 0.16 0.16
+Ns 22
+illum 2
+
+newmtl forest
+Ka 0.94 0.94 0.94
+Kd 0.370 0.520 0.430
+Ks 0.13 0.13 0.13
+Ns 18
+illum 2
+
+newmtl sage
+Ka 0.94 0.94 0.94
+Kd 0.490 0.620 0.510
+Ks 0.12 0.12 0.12
+Ns 14
+illum 2
+
+newmtl walnut
+Ka 0.94 0.94 0.94
+Kd 0.390 0.250 0.170
+Ks 0.2 0.2 0.2
+Ns 32
+illum 2
+

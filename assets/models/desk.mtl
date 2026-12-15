@@ -1,0 +1,42 @@
+newmtl brass
+Ka 0.94 0.94 0.94
+Kd 0.720 0.540 0.300
+Ks 0.45 0.45 0.45
+Ns 66
+illum 2
+
+newmtl cream
+Ka 0.94 0.94 0.94
+Kd 0.890 0.850 0.770
+Ks 0.16 0.16 0.16
+Ns 22
+illum 2
+
+newmtl ink
+Ka 0.94 0.94 0.94
+Kd 0.210 0.250 0.250
+Ks 0.32 0.32 0.32
+Ns 52
+illum 2
+
+newmtl oak
+Ka 0.94 0.94 0.94
+Kd 0.660 0.440 0.280
+Ks 0.21 0.21 0.21
+Ns 28
+illum 2
+
+newmtl rust
+Ka 0.94 0.94 0.94
+Kd 0.620 0.320 0.240
+Ks 0.14 0.14 0.14
+Ns 20
+illum 2
+
+newmtl walnut
+Ka 0.94 0.94 0.94
+Kd 0.390 0.250 0.170
+Ks 0.2 0.2 0.2
+Ns 32
+illum 2
+

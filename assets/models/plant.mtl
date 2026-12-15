@@ -1,0 +1,28 @@
+newmtl leaf_dark
+Ka 0.94 0.94 0.94
+Kd 0.280 0.460 0.280
+Ks 0.23 0.23 0.23
+Ns 32
+illum 2
+
+newmtl leaf_light
+Ka 0.94 0.94 0.94
+Kd 0.440 0.630 0.340
+Ks 0.23 0.23 0.23
+Ns 36
+illum 2
+
+newmtl soil
+Ka 0.94 0.94 0.94
+Kd 0.300 0.230 0.180
+Ks 0.05 0.05 0.05
+Ns 7
+illum 2
+
+newmtl terracotta
+Ka 0.94 0.94 0.94
+Kd 0.710 0.410 0.300
+Ks 0.25 0.25 0.25
+Ns 31
+illum 2
+

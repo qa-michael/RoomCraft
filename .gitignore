@@ -1,0 +1,5 @@
+/build*/
+/cmake-build-*/
+/.roomcraft.ini
+/imgui.ini
+.DS_Store

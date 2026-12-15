@@ -1,0 +1,14 @@
+newmtl terracotta
+Ka 0.94 0.94 0.94
+Kd 0.710 0.410 0.300
+Ks 0.25 0.25 0.25
+Ns 31
+illum 2
+
+newmtl walnut
+Ka 0.94 0.94 0.94
+Kd 0.390 0.250 0.170
+Ks 0.2 0.2 0.2
+Ns 32
+illum 2
+
